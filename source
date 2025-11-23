@@ -1,0 +1,19 @@
+#include<stdio.h>
+
+#define printf PF
+#define max maximum
+
+
+void main(){
+    
+    printf("Hello world"); // this is hello world
+    
+    int i = max;
+    /* this is
+    my first 
+    program */
+    
+    printf("i am sahil"); // this is second line
+    
+    int i = 10;
+}
